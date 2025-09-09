@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Eternal Love for Dhara ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap');
+    
+    :root {
+      --rose: #e8b4bc;
+      --deep-rose: #c26d8a;
+      --gold: #d4af7a;
+      --ivory: #f9f5f0;
+      --chocolate: #3a2e2a;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--ivory);
+      color: var(--chocolate);
+      line-height: 1.8;
+      overflow-x: hidden;
+      min-height: 100vh;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(232, 180, 188, 0.1) 0%, rgba(232, 180, 188, 0) 20%),
+        radial-gradient(circle at 90% 80%, rgba(232, 180, 188, 0.1) 0%, rgba(232, 180, 188, 0) 20%);
+    }
+    
+    .overlay {
+      min-height: 100vh;
+      padding: 30px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    .love-letter {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(58, 46, 42, 0.1);
+      position: relative;
+      overflow: hidden;
+      border: 2px solid var(--rose);
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+    
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    
+    .love-letter::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background: linear-gradient(90deg, var(--rose), var(--deep-rose));
+    }
+    
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      color: var(--deep-rose);
+      font-size: 3.2rem;
+      margin-bottom: 25px;
+      text-align: center;
+      position: relative;
+    }
+    
+    h1::after {
+      content: "";
+      display: block;
+      width: 100px;
+      height: 3px;
+      background: var(--gold);
+      margin: 15px auto;
+    }
+    
+    .date {
+      text-align: right;
+      font-style: italic;
+      color: var(--deep-rose);
+      margin-bottom: 25px;
+      font-size: 1rem;
+    }
+    
+    .content {
+      position: relative;
+    }
+    
+    p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      text-align: justify;
+    }
+    
+    .signature {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.2rem;
+      color: var(--deep-rose);
+      text-align: right;
+      margin-top: 35px;
+    }
+    
+    .heart {
+      color: var(--deep-rose);
+      animation: heartBeat 1.5s infinite;
+      display: inline-block;
+      font-size: 2.5rem;
+      vertical-align: middle;
+    }
+    
+    .memory-box {
+      background: rgba(232, 180, 188, 0.1);
+      border-left: 4px solid var(--deep-rose);
+      padding: 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    
+    .memory-box h3 {
+      font-family: 'Dancing Script', cursive;
+      color: var(--chocolate);
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+    
+    .memory-box ul {
+      padding-left: 20px;
+    }
+    
+    .memory-box li {
+      margin-bottom: 10px;
+      position: relative;
+      list-style-type: none;
+      padding-left: 25px;
+      font-size: 1rem;
+    }
+    
+    .memory-box li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--deep-rose);
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    
+    .memory-visual {
+      background: white;
+      border: 1px solid var(--rose);
+      border-radius: 12px;
+      padding: 25px;
+      margin: 30px 0;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .memory-visual:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    
+    .memory-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: var(--deep-rose);
+      display: inline-block;
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .memory-poem {
+      font-family: 'Dancing Script', cursive;
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--chocolate);
+      font-size: 1.4rem;
+      position: relative;
+    }
+    
+    .memory-poem::before,
+    .memory-poem::after {
+      content: '"';
+      font-size: 2rem;
+      color: var(--rose);
+      line-height: 0;
+      position: relative;
+      top: 0.5rem;
+    }
+    
+    .choices {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 35px;
+    }
+    
+    button {
+      background: var(--deep-rose);
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 1.1rem;
+      font-weight: 400;
+    }
+    
+    button:hover {
+      background: var(--chocolate);
+      transform: translateY(-2px);
+    }
+    
+    /* Floating hearts background */
+    .floating-hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+    
+    .heart-particle {
+      position: absolute;
+      color: rgba(194, 109, 138, 0.4);
+      font-size: 16px;
+      animation: floatUp 15s linear infinite;
+      opacity: 0;
+    }
+    
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.6;
+      }
+      90% {
+        opacity: 0.4;
+      }
+      100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    @keyframes heartBeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.1); }
+      50% { transform: scale(0.9); }
+      75% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    @media (max-width: 768px) {
+      .love-letter {
+        padding: 25px 15px;
+        margin: 15px;
+      }
+      
+      h1 {
+        font-size: 2.5rem;
+      }
+      
+      p {
+        font-size: 1rem;
+      }
+      
+      .memory-visual {
+        padding: 20px;
+      }
+      
+      .choices {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="overlay">
+
+<!-- Floating hearts background with 30 hearts -->
+<div class="floating-hearts" id="floatingHearts"></div>
+
+<!-- ===== MAIN LOVE LETTER ===== -->
+<div class="love-letter">
+  <h1>To My Dearest Dhara <span class="heart">❤</span></h1>
+  
+  <div class="date">On this day, and every day hereafter</div>
+  
+  <div class="content">
+    <p>My love,</p>
+    
+    <p>From the moment our souls first recognized each other, I knew my life would never be the same. This letter is but a small token of the infinite love I carry for you in my heart.</p>
+    
+    <div class="memory-box">
+      <h3>Our Beautiful Beginning</h3>
+      <p>Do you remember when we first met? The way your eyes sparkled with hidden stories, the gentle curve of your smile that felt like coming home. That ordinary moment became the most extraordinary turning point of my life.</p>
+    </div>
+    
+    <div class="memory-visual">
+      <div class="memory-icon">🌹</div>
+      <div class="memory-poem">
+        Like roses know to bloom for spring,<br>
+        My heart knew to beat for you
+      </div>
+    </div>
+    
+    <p>During this waiting period, my love for you only grows deeper. I cherish every text, every glance, every moment we share - each one a precious jewel I treasure in the secret chambers of my heart.</p>
+    
+    <div class="memory-box">
+      <h3>What I Love About You</h3>
+      <ul>
+        <li>The way your eyes light up when you talk about your passions</li>
+        <li>Your strength that inspires me to be better</li>
+        <li>Your kindness that touches everyone around you</li>
+        <li>That secret smile meant only for me</li>
+      </ul>
+    </div>
+    
+    <p>I promise to honor this sacred time of waiting, to respect your family's wishes, and to use this period to become the man worthy of standing beside you. My love isn't measured in days apart but in the lifetime of togetherness that awaits us.</p>
+    
+    <div class="memory-visual">
+      <div class="memory-icon">💌</div>
+      <div class="memory-poem">
+        If love were time, I'd give you eternity<br>
+        If love were space, I'd give you infinity
+      </div>
+    </div>
+    
+    <p>When the time is right, I dream of the day I can ask for your hand properly, to begin our official journey together with the blessings of those you hold dear. Until then, know that my heart beats only for you.</p>
+    
+    <div class="choices">
+      <button onclick="showMemoryLane()">Walk Down Memory Lane</button>
+      <button onclick="showFutureDreams()">See Our Future</button>
+    </div>
+    
+    <p>Forever yours,</p>
+    <div class="signature">[Your Name]</div>
+  </div>
+</div>
+
+<!-- ===== MEMORY LANE ===== -->
+<div id="memoryLane" class="love-letter" style="display:none;">
+  <h1>Our Timeless Memories <span class="heart">📸</span></h1>
+  
+  <div class="content">
+    <div class="memory-box">
+      <h3>First Meeting</h3>
+      <p>That fateful day when the universe conspired to bring us together. The way you [specific memory] made my heart stop and restart in a new rhythm meant only for you.</p>
+    </div>
+    
+    <div class="memory-visual">
+      <div class="memory-icon">🌟</div>
+      <div class="memory-poem">
+        The moment I saw you,<br>
+        All my tomorrows began
+      </div>
+    </div>
+    
+    <div class="memory-box">
+      <h3>Special Moments</h3>
+      <ul>
+        <li>That time we [specific shared memory]</li>
+        <li>When you [specific thing she did] that made me fall deeper in love</li>
+        <li>Our inside joke about [personal reference]</li>
+        <li>The way you [specific trait] that no one else notices</li>
+      </ul>
+    </div>
+    
+    <button onclick="backToLetter()">Return to Love Letter</button>
+  </div>
+</div>
+
+<!-- ===== FUTURE DREAMS ===== -->
+<div id="futureDreams" class="love-letter" style="display:none;">
+  <h1>Our Beautiful Future <span class="heart">✨</span></h1>
+  
+  <div class="content">
+    <p>My love, this waiting period is but the first page of our eternal story. Here's what I dream for us:</p>
+    
+    <div class="memory-box">
+      <h3>Our Home</h3>
+      <p>I imagine waking up to sunlight filtering through curtains, finding you already awake and [specific activity]. Our home filled with [personal details], and every corner whispering of our love.</p>
+    </div>
+    
+    <div class="memory-visual">
+      <div class="memory-icon">🏡</div>
+      <div class="memory-poem">
+        Not a house but a home,<br>
+        Built with love's blueprint
+      </div>
+    </div>
+    
+    <div class="memory-box">
+      <h3>Life Together</h3>
+      <ul>
+        <li>Sunday mornings with [personal detail]</li>
+        <li>Celebrating [specific tradition] every year</li>
+        <li>Growing old together while still acting like kids</li>
+        <li>Facing life's challenges hand in hand</li>
+      </ul>
+    </div>
+    
+    <div class="memory-visual">
+     极
+      <div class="memory-icon">💍</div>
+      <div class="memory-poem">
+        I don't just want to marry you once,<br>
+        I want to choose you anew each morning
+      </div>
+    </div>
+    
+    <button onclick="backToLetter()">Return to Love Letter</button>
+  </div>
+</div>
+
+</div>
+
+<script>
+  // Create floating hearts - now with 30 hearts
+  function createHearts() {
+    const heartsContainer = document.getElementById('floatingHearts');
+    const heartSymbols = ['❤', '💕', '💖', '💗', '💓', '💘'];
+    
+    for (let i = 0; i < 30; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart-particle';
+      heart.innerHTML = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDelay = Math.random() * 15 + 's';
+      heart.style.fontSize = (Math.random() * 15 + 15) + 'px';
+      heartsContainer.appendChild(heart);
+    }
+  }
+  
+  // Navigation functions
+  function showMemoryLane() {
+    document.querySelector('.love-letter').style.display = 'none';
+    document.getElementById('memoryLane').style.display = 'block';
+    document.querySelector('.overlay').scrollTop = 0;
+  }
+  
+  function showFutureDreams() {
+    document.querySelector('.love-letter').style.display = 'none';
+    document.getElementById('futureDreams').style.display = 'block';
+    document.querySelector('.overlay').scrollTop = 0;
+  }
+  
+  function backToLetter() {
+    document.getElementById('memoryLane').style.display = 'none';
+    document.getElementById('futureDreams').style.display = 'none';
+    document.querySelector('.love-letter').style.display = 'block';
+    document.querySelector('.overlay').scrollTop = 0;
+  }
+  
+  // Initialize effects when page loads
+  window.onload = function() {
+    createHearts();
+  };
+</script>
+</body>
+</html>
